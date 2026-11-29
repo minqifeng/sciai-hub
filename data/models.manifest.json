@@ -3,14 +3,14 @@
   "schemaVersion": "1.0.0",
   "sourceName": "OpenRouter Model Catalog",
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "sourceFetchedAt": "2026-11-28T09:37:47.161Z",
-  "validatedAt": "2026-11-28T09:37:47.161Z",
+  "sourceFetchedAt": "2026-11-29T09:39:32.851Z",
+  "validatedAt": "2026-11-29T09:39:32.851Z",
   "status": "live",
   "freshness": {
     "cadence": "daily",
     "freshnessPolicy": "live-catalog",
-    "refreshedAt": "2026-11-28T09:37:47.161Z",
-    "snapshotDate": "2026-11-28"
+    "refreshedAt": "2026-11-29T09:39:32.851Z",
+    "snapshotDate": "2026-11-29"
   },
   "lineage": {
     "mode": "catalog-sync",
@@ -2094,8 +2094,8 @@
       "provider": "moonshotai",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.0000002403",
-        "completion": "0.0000084023",
+        "prompt": "0.000000253",
+        "completion": "0.0000088",
         "request": null,
         "image": null
       },
@@ -9161,8 +9161,58 @@
       "provider": "z-ai",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.00000062",
-        "completion": "0.00000242",
+        "prompt": "0.000000007",
+        "completion": "0.0000068",
+        "request": null,
+        "image": null
+      },
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "topProvider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "supportedParameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "id": "z-ai/glm-5.2:batch",
+      "name": "Z.ai: GLM 5.2 (batch)",
+      "provider": "z-ai",
+      "contextLength": 1048576,
+      "pricing": {
+        "prompt": "0.000000322",
+        "completion": "0.000000989",
         "request": null,
         "image": null
       },
@@ -9434,7 +9484,7 @@
       "contextLength": 262144,
       "pricing": {
         "prompt": "0.0000005",
-        "completion": "0.0000022",
+        "completion": "0.00000215",
         "request": null,
         "image": null
       },
@@ -9451,7 +9501,7 @@
       },
       "topProvider": {
         "context_length": 262144,
-        "max_completion_tokens": 16384,
+        "max_completion_tokens": 235929,
         "is_moderated": false
       },
       "supportedParameters": [
@@ -16453,8 +16503,8 @@
       "provider": "openai",
       "contextLength": 131072,
       "pricing": {
-        "prompt": "0.00000003",
-        "completion": "0.00000013",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
         "request": null,
         "image": null
       },
@@ -16471,7 +16521,7 @@
       },
       "topProvider": {
         "context_length": 131072,
-        "max_completion_tokens": 117964,
+        "max_completion_tokens": 65536,
         "is_moderated": false
       },
       "supportedParameters": [
@@ -17057,47 +17107,6 @@
       ]
     },
     {
-      "id": "moonshotai/kimi-k2",
-      "name": "MoonshotAI: Kimi K2 0711",
-      "provider": "moonshotai",
-      "contextLength": 131072,
-      "pricing": {
-        "prompt": "0.00000057",
-        "completion": "0.0000023",
-        "request": null,
-        "image": null
-      },
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "topProvider": {
-        "context_length": 131072,
-        "max_completion_tokens": 98304,
-        "is_moderated": false
-      },
-      "supportedParameters": [
-        "frequency_penalty",
-        "max_tokens",
-        "presence_penalty",
-        "repetition_penalty",
-        "seed",
-        "stop",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ]
-    },
-    {
       "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
       "name": "Venice: Uncensored",
       "provider": "cognitivecomputations",
@@ -17550,8 +17559,8 @@
       "provider": "deepseek",
       "contextLength": 163840,
       "pricing": {
-        "prompt": "0.000000571",
-        "completion": "0.000002286",
+        "prompt": "0.0000005",
+        "completion": "0.00000218",
         "request": null,
         "image": null
       },
@@ -17567,8 +17576,8 @@
         "instruct_type": "deepseek-r1"
       },
       "topProvider": {
-        "context_length": 128000,
-        "max_completion_tokens": 32000,
+        "context_length": 163840,
+        "max_completion_tokens": 147456,
         "is_moderated": false
       },
       "supportedParameters": [
