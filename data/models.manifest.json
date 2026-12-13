@@ -3,14 +3,14 @@
   "schemaVersion": "1.0.0",
   "sourceName": "OpenRouter Model Catalog",
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "sourceFetchedAt": "2026-12-12T16:16:09.408Z",
-  "validatedAt": "2026-12-12T16:16:09.409Z",
+  "sourceFetchedAt": "2026-12-13T15:15:38.202Z",
+  "validatedAt": "2026-12-13T15:15:38.202Z",
   "status": "live",
   "freshness": {
     "cadence": "daily",
     "freshnessPolicy": "live-catalog",
-    "refreshedAt": "2026-12-12T16:16:09.408Z",
-    "snapshotDate": "2026-12-12"
+    "refreshedAt": "2026-12-13T15:15:38.202Z",
+    "snapshotDate": "2026-12-13"
   },
   "lineage": {
     "mode": "catalog-sync",
@@ -251,8 +251,8 @@
       "provider": "qwen",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.000000039",
-        "completion": "0.00000029",
+        "prompt": "0.000000029",
+        "completion": "0.000000175",
         "request": null,
         "image": null
       },
@@ -527,8 +527,8 @@
       "provider": "amazon",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.000000765",
-        "completion": "0.000002385",
+        "prompt": "0.0000006375",
+        "completion": "0.0000019875",
         "request": null,
         "image": null
       },
@@ -744,8 +744,8 @@
       "provider": "~moonshotai",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.0000002403",
-        "completion": "0.0000081523",
+        "prompt": "0.000000253",
+        "completion": "0.0000081",
         "request": null,
         "image": null
       },
@@ -763,8 +763,8 @@
         "instruct_type": null
       },
       "topProvider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "context_length": 770000,
+        "max_completion_tokens": 693000,
         "is_moderated": false
       },
       "supportedParameters": [
@@ -3220,6 +3220,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -6823,7 +6824,7 @@
       "contextLength": 1048576,
       "pricing": {
         "prompt": "0.0000000356",
-        "completion": "0.0000000784",
+        "completion": "0.0000000815",
         "request": null,
         "image": null
       },
@@ -8972,6 +8973,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -10054,8 +10056,8 @@
       "provider": "z-ai",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.000000007",
-        "completion": "0.0000058",
+        "prompt": "0.00000062",
+        "completion": "0.00000242",
         "request": null,
         "image": null
       },
@@ -11389,6 +11391,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -13345,8 +13348,8 @@
       "provider": "qwen",
       "contextLength": 262144,
       "pricing": {
-        "prompt": "0.000000083",
-        "completion": "0.000000122",
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
         "request": null,
         "image": null
       },
@@ -13418,7 +13421,7 @@
       "topProvider": {
         "context_length": 1050000,
         "max_completion_tokens": 128000,
-        "is_moderated": false
+        "is_moderated": true
       },
       "supportedParameters": [
         "include_reasoning",
@@ -14298,8 +14301,8 @@
       "provider": "qwen",
       "contextLength": 262144,
       "pricing": {
-        "prompt": "0.00000045",
-        "completion": "0.000003",
+        "prompt": "0.0000006",
+        "completion": "0.0000036",
         "request": null,
         "image": null
       },
@@ -14317,8 +14320,8 @@
         "instruct_type": null
       },
       "topProvider": {
-        "context_length": 262144,
-        "max_completion_tokens": 81920,
+        "context_length": 256000,
+        "max_completion_tokens": 64000,
         "is_moderated": false
       },
       "supportedParameters": [
@@ -16537,8 +16540,8 @@
       "provider": "qwen",
       "contextLength": 262144,
       "pricing": {
-        "prompt": "0.00000021",
-        "completion": "0.0000019",
+        "prompt": "0.0000002",
+        "completion": "0.00000088",
         "request": null,
         "image": null
       },
@@ -16555,8 +16558,8 @@
         "instruct_type": null
       },
       "topProvider": {
-        "context_length": 131072,
-        "max_completion_tokens": 32768,
+        "context_length": 262144,
+        "max_completion_tokens": 16384,
         "is_moderated": false
       },
       "supportedParameters": [
