@@ -3,21 +3,88 @@
   "schemaVersion": "1.0.0",
   "sourceName": "OpenRouter Model Catalog",
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "sourceFetchedAt": "2026-12-15T20:59:30.336Z",
-  "validatedAt": "2026-12-15T20:59:30.337Z",
+  "sourceFetchedAt": "2026-12-16T12:59:54.991Z",
+  "validatedAt": "2026-12-16T12:59:54.991Z",
   "status": "live",
   "freshness": {
     "cadence": "daily",
     "freshnessPolicy": "live-catalog",
-    "refreshedAt": "2026-12-15T20:59:30.336Z",
-    "snapshotDate": "2026-12-15"
+    "refreshedAt": "2026-12-16T12:59:54.991Z",
+    "snapshotDate": "2026-12-16"
   },
   "lineage": {
     "mode": "catalog-sync",
     "generator": ".github/scripts/sync-models.js"
   },
-  "recordCount": 472,
+  "recordCount": 473,
   "records": [
+    {
+      "id": "google/lyria-4",
+      "name": "Google: Lyria 4",
+      "provider": "google",
+      "contextLength": 1048576,
+      "pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "request": "0.1",
+        "image": null
+      },
+      "architecture": {
+        "modality": "text+audio->text+audio",
+        "input_modalities": [
+          "text",
+          "audio"
+        ],
+        "output_modalities": [
+          "text",
+          "audio"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "topProvider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 65536,
+        "is_moderated": false
+      },
+      "supportedParameters": [
+        "max_tokens",
+        "response_format",
+        "seed",
+        "temperature",
+        "top_p"
+      ]
+    },
+    {
+      "id": "juice/juice-1",
+      "name": "MagicPath: Juice 1",
+      "provider": "juice",
+      "contextLength": 32000,
+      "pricing": {
+        "prompt": "0.000004",
+        "completion": "0.000022",
+        "request": null,
+        "image": null
+      },
+      "architecture": {
+        "modality": "text+image->text",
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "topProvider": {
+        "context_length": 32000,
+        "max_completion_tokens": 28800,
+        "is_moderated": false
+      },
+      "supportedParameters": []
+    },
     {
       "id": "qwen/qwen3.8-flash-next",
       "name": "Qwen: Qwen3.8 Flash Next",
@@ -60,6 +127,8 @@
         "stop",
         "structured_outputs",
         "temperature",
+        "tool_choice",
+        "tools",
         "top_k",
         "top_p"
       ]
@@ -95,36 +164,6 @@
         "tool_choice",
         "tools"
       ]
-    },
-    {
-      "id": "juice/juice-1",
-      "name": "Juice: Juice 1",
-      "provider": "juice",
-      "contextLength": 32000,
-      "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.000022",
-        "request": null,
-        "image": null
-      },
-      "architecture": {
-        "modality": "text+image->text",
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "topProvider": {
-        "context_length": 32000,
-        "max_completion_tokens": 28800,
-        "is_moderated": false
-      },
-      "supportedParameters": []
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
@@ -353,13 +392,13 @@
       ]
     },
     {
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Meta: Muse Ember 1.1 (free)",
+      "id": "meta/muse-ember-1.1",
+      "name": "Meta: Muse Ember 1.1",
       "provider": "meta",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0",
-        "completion": "0",
+        "prompt": "0.00000007",
+        "completion": "0.00000035",
         "request": null,
         "image": null
       },
@@ -380,8 +419,8 @@
       },
       "topProvider": {
         "context_length": 1048576,
-        "max_completion_tokens": 524288,
-        "is_moderated": false
+        "max_completion_tokens": 943718,
+        "is_moderated": true
       },
       "supportedParameters": [
         "include_reasoning",
@@ -1023,8 +1062,8 @@
         "instruct_type": null
       },
       "topProvider": {
-        "context_length": 1000000,
-        "max_completion_tokens": 64000,
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "supportedParameters": [
@@ -1148,8 +1187,8 @@
       "provider": "upstage",
       "contextLength": 524288,
       "pricing": {
-        "prompt": "0.00000001",
-        "completion": "0.00000004",
+        "prompt": "0.00000003",
+        "completion": "0.00000012",
         "request": null,
         "image": null
       },
@@ -2314,8 +2353,8 @@
       "provider": "thinkingmachines",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.000001",
+        "prompt": "0.00000015",
+        "completion": "0.0000005",
         "request": null,
         "image": null
       },
@@ -2472,8 +2511,8 @@
       },
       "topProvider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": true
+        "max_completion_tokens": 524288,
+        "is_moderated": false
       },
       "supportedParameters": [
         "include_reasoning",
@@ -3399,8 +3438,8 @@
       "provider": "minimax",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
         "request": null,
         "image": null
       },
@@ -3452,8 +3491,8 @@
       "provider": "deepseek",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.000000036",
-        "completion": "0.0000005",
+        "prompt": "0.000000045",
+        "completion": "0.00000025",
         "request": null,
         "image": null
       },
@@ -5817,8 +5856,8 @@
       "provider": "~deepseek",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.00000055",
-        "completion": "0.000002",
+        "prompt": "0.00000066",
+        "completion": "0.00000198",
         "request": null,
         "image": null
       },
@@ -8084,8 +8123,8 @@
       "provider": "deepseek",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.00000055",
-        "completion": "0.000002",
+        "prompt": "0.00000066",
+        "completion": "0.00000198",
         "request": null,
         "image": null
       },
@@ -11850,8 +11889,8 @@
       "provider": "qwen",
       "contextLength": 262144,
       "pricing": {
-        "prompt": "0.000000111",
-        "completion": "0.000000835",
+        "prompt": "0.00000012",
+        "completion": "0.0000009",
         "request": null,
         "image": null
       },
@@ -12171,8 +12210,8 @@
       "provider": "deepseek",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.00000070318",
-        "completion": "0.0000015369",
+        "prompt": "0.000000888188",
+        "completion": "0.0000015082",
         "request": null,
         "image": null
       },
@@ -12496,8 +12535,8 @@
       "provider": "z-ai",
       "contextLength": 204800,
       "pricing": {
-        "prompt": "0.0000009394",
-        "completion": "0.0000029524",
+        "prompt": "0.0000014",
+        "completion": "0.0000044",
         "request": null,
         "image": null
       },
@@ -12590,8 +12629,8 @@
       "provider": "google",
       "contextLength": 262144,
       "pricing": {
-        "prompt": "0.0000000765",
-        "completion": "0.0000002295",
+        "prompt": "0.00000009",
+        "completion": "0.00000027",
         "request": null,
         "image": null
       },
@@ -13599,8 +13638,8 @@
       "provider": "qwen",
       "contextLength": 262144,
       "pricing": {
-        "prompt": "0.000000074",
-        "completion": "0.000000108",
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
         "request": null,
         "image": null
       },
@@ -13951,8 +13990,8 @@
       "provider": "qwen",
       "contextLength": 262144,
       "pricing": {
-        "prompt": "0.00000014",
-        "completion": "0.000001",
+        "prompt": "0.000000065",
+        "completion": "0.00000075",
         "request": null,
         "image": null
       },
@@ -13971,7 +14010,7 @@
       },
       "topProvider": {
         "context_length": 262144,
-        "max_completion_tokens": 81920,
+        "max_completion_tokens": 131072,
         "is_moderated": false
       },
       "supportedParameters": [
@@ -19511,8 +19550,8 @@
       "provider": "deepseek",
       "contextLength": 163840,
       "pricing": {
-        "prompt": "0.00000032",
-        "completion": "0.00000089",
+        "prompt": "0.0000002574",
+        "completion": "0.0000010287",
         "request": null,
         "image": null
       },
@@ -19528,8 +19567,8 @@
         "instruct_type": null
       },
       "topProvider": {
-        "context_length": 163840,
-        "max_completion_tokens": 16384,
+        "context_length": 128000,
+        "max_completion_tokens": 16000,
         "is_moderated": false
       },
       "supportedParameters": [
