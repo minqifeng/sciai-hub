@@ -3,20 +3,20 @@
   "schemaVersion": "1.0.0",
   "sourceName": "OpenRouter Model Catalog",
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "sourceFetchedAt": "2026-12-24T08:02:50.743Z",
-  "validatedAt": "2026-12-24T08:02:50.743Z",
+  "sourceFetchedAt": "2026-12-25T08:21:30.595Z",
+  "validatedAt": "2026-12-25T08:21:30.595Z",
   "status": "live",
   "freshness": {
     "cadence": "daily",
     "freshnessPolicy": "live-catalog",
-    "refreshedAt": "2026-12-24T08:02:50.743Z",
-    "snapshotDate": "2026-12-24"
+    "refreshedAt": "2026-12-25T08:21:30.595Z",
+    "snapshotDate": "2026-12-25"
   },
   "lineage": {
     "mode": "catalog-sync",
     "generator": ".github/scripts/sync-models.js"
   },
-  "recordCount": 490,
+  "recordCount": 489,
   "records": [
     {
       "id": "tencent/hy4.1-flash",
@@ -440,6 +440,7 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
+        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "presence_penalty",
@@ -895,8 +896,8 @@
       "provider": "deepseek",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.000000035",
-        "completion": "0.000000133",
+        "prompt": "0.000000027",
+        "completion": "0.000000159",
         "request": null,
         "image": null
       },
@@ -1387,8 +1388,8 @@
         "instruct_type": null
       },
       "topProvider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "context_length": 1000000,
+        "max_completion_tokens": 524288,
         "is_moderated": false
       },
       "supportedParameters": [
@@ -1604,8 +1605,8 @@
       "provider": "amazon",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.0000005",
-        "completion": "0.00000133",
+        "prompt": "0.000000485",
+        "completion": "0.000001466",
         "request": null,
         "image": null
       },
@@ -3341,7 +3342,7 @@
       "topProvider": {
         "context_length": 1000000,
         "max_completion_tokens": 128000,
-        "is_moderated": true
+        "is_moderated": false
       },
       "supportedParameters": [
         "include_reasoning",
@@ -3662,6 +3663,8 @@
         "reasoning",
         "repetition_penalty",
         "response_format",
+        "seed",
+        "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -3845,6 +3848,8 @@
         "reasoning",
         "repetition_penalty",
         "response_format",
+        "seed",
+        "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -6905,7 +6910,6 @@
         "logprobs",
         "max_tokens",
         "min_p",
-        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -8616,8 +8620,8 @@
       "provider": "z-ai",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.0000000774",
-        "completion": "0.000001554",
+        "prompt": "0.00000045",
+        "completion": "0.000002",
         "request": null,
         "image": null
       },
@@ -9175,7 +9179,6 @@
         "logprobs",
         "max_tokens",
         "min_p",
-        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -9448,6 +9451,8 @@
         "reasoning_effort",
         "repetition_penalty",
         "response_format",
+        "seed",
+        "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -9745,54 +9750,6 @@
         "seed",
         "stop",
         "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ]
-    },
-    {
-      "id": "thinkingmachines/inkling-small",
-      "name": "Thinking Machines: Inkling Small",
-      "provider": "thinkingmachines",
-      "contextLength": 524288,
-      "pricing": {
-        "prompt": "0.00000045",
-        "completion": "0.0000012",
-        "request": null,
-        "image": null
-      },
-      "architecture": {
-        "modality": "text+image+audio->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "topProvider": {
-        "context_length": 524288,
-        "max_completion_tokens": 262144,
-        "is_moderated": false
-      },
-      "supportedParameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "seed",
-        "stop",
         "temperature",
         "tool_choice",
         "tools",
@@ -10307,8 +10264,8 @@
       "provider": "moonshotai",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.00000185",
-        "completion": "0.0000095",
+        "prompt": "0.0000023",
+        "completion": "0.000012",
         "request": null,
         "image": null
       },
@@ -11488,7 +11445,7 @@
       "topProvider": {
         "context_length": 1000000,
         "max_completion_tokens": 128000,
-        "is_moderated": true
+        "is_moderated": false
       },
       "supportedParameters": [
         "include_reasoning",
@@ -12725,8 +12682,8 @@
       "provider": "~moonshotai",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.00000185",
-        "completion": "0.0000095",
+        "prompt": "0.0000023",
+        "completion": "0.000012",
         "request": null,
         "image": null
       },
@@ -13281,7 +13238,7 @@
       "contextLength": 1048576,
       "pricing": {
         "prompt": "0.00000089",
-        "completion": "0.0000015016",
+        "completion": "0.0000015069",
         "request": null,
         "image": null
       },
@@ -13843,8 +13800,8 @@
       "provider": "google",
       "contextLength": 262144,
       "pricing": {
-        "prompt": "0.0000002",
-        "completion": "0.0000004",
+        "prompt": "0.000000069",
+        "completion": "0.000000115",
         "request": null,
         "image": null
       },
@@ -21062,8 +21019,8 @@
       "provider": "meta-llama",
       "contextLength": 131072,
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.00000008",
+        "prompt": "0.00000002",
+        "completion": "0.00000004",
         "request": null,
         "image": null
       },
@@ -21080,7 +21037,7 @@
       },
       "topProvider": {
         "context_length": 131072,
-        "max_completion_tokens": 117964,
+        "max_completion_tokens": 16384,
         "is_moderated": false
       },
       "supportedParameters": [
