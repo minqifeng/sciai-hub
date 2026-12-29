@@ -3,20 +3,20 @@
   "schemaVersion": "1.0.0",
   "sourceName": "OpenRouter Model Catalog",
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "sourceFetchedAt": "2026-12-27T07:58:56.854Z",
-  "validatedAt": "2026-12-27T07:58:56.854Z",
+  "sourceFetchedAt": "2026-12-29T08:57:22.046Z",
+  "validatedAt": "2026-12-29T08:57:22.046Z",
   "status": "live",
   "freshness": {
     "cadence": "daily",
     "freshnessPolicy": "live-catalog",
-    "refreshedAt": "2026-12-27T07:58:56.854Z",
-    "snapshotDate": "2026-12-27"
+    "refreshedAt": "2026-12-29T08:57:22.046Z",
+    "snapshotDate": "2026-12-29"
   },
   "lineage": {
     "mode": "catalog-sync",
     "generator": ".github/scripts/sync-models.js"
   },
-  "recordCount": 496,
+  "recordCount": 491,
   "records": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -234,6 +234,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -319,6 +320,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -509,7 +511,7 @@
       "provider": "meta",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.00000029",
+        "prompt": "0.0000003",
         "completion": "0.0000012",
         "request": null,
         "image": null
@@ -528,8 +530,8 @@
         "instruct_type": null
       },
       "topProvider": {
-        "context_length": 262144,
-        "max_completion_tokens": 65536,
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "supportedParameters": [
@@ -778,6 +780,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -824,6 +827,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -870,6 +874,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "response_format",
@@ -990,8 +995,8 @@
       "provider": "deepseek",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.0000001",
+        "prompt": "0.000000015",
+        "completion": "0.00000006",
         "request": null,
         "image": null
       },
@@ -1009,7 +1014,7 @@
       },
       "topProvider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 393216,
         "is_moderated": false
       },
       "supportedParameters": [
@@ -1044,8 +1049,8 @@
       "provider": "deepseek",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.000000021",
-        "completion": "0.000000123",
+        "prompt": "0.000000038",
+        "completion": "0.000000135",
         "request": null,
         "image": null
       },
@@ -1547,6 +1552,7 @@
         "logit_bias",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -1754,8 +1760,8 @@
       "provider": "amazon",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.000000485",
-        "completion": "0.000001466",
+        "prompt": "0.0000005",
+        "completion": "0.000001337",
         "request": null,
         "image": null
       },
@@ -1828,6 +1834,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -2055,6 +2062,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -2096,8 +2104,8 @@
         "instruct_type": null
       },
       "topProvider": {
-        "context_length": 1000000,
-        "max_completion_tokens": 64000,
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "supportedParameters": [
@@ -2107,6 +2115,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -2662,6 +2671,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -2832,6 +2842,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -3004,6 +3015,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -3053,6 +3065,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -3102,6 +3115,7 @@
         "logit_bias",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -3386,8 +3400,8 @@
       "provider": "thinkingmachines",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000005",
+        "prompt": "0.00000019",
+        "completion": "0.0000015",
         "request": null,
         "image": null
       },
@@ -3404,8 +3418,8 @@
         "instruct_type": null
       },
       "topProvider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "context_length": 262144,
+        "max_completion_tokens": 40960,
         "is_moderated": false
       },
       "supportedParameters": [
@@ -3464,6 +3478,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -3506,6 +3521,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -3681,6 +3697,7 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -3730,6 +3747,7 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -3817,6 +3835,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -3954,6 +3973,7 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -4002,6 +4022,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -4409,6 +4430,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -4600,6 +4622,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -4853,6 +4876,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -4900,6 +4924,7 @@
         "logit_bias",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -4949,6 +4974,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -4991,8 +5017,8 @@
         "instruct_type": null
       },
       "topProvider": {
-        "context_length": 1000000,
-        "max_completion_tokens": 262144,
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "supportedParameters": [
@@ -5002,6 +5028,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -5054,6 +5081,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -5377,7 +5405,7 @@
       "topProvider": {
         "context_length": 1048576,
         "max_completion_tokens": 943718,
-        "is_moderated": false
+        "is_moderated": true
       },
       "supportedParameters": [
         "include_reasoning",
@@ -5601,6 +5629,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -5621,8 +5650,8 @@
       "provider": "inclusionai",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.000000225",
+        "prompt": "0.0000004",
+        "completion": "0.0000012",
         "request": null,
         "image": null
       },
@@ -5779,6 +5808,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -5864,6 +5894,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -5995,6 +6026,7 @@
         "logit_bias",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -6516,6 +6548,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -6601,6 +6634,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -6787,6 +6821,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -6835,6 +6870,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -6929,6 +6965,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "response_format",
@@ -6976,6 +7013,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -7069,6 +7107,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -7091,8 +7130,8 @@
       "provider": "~deepseek",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.0000001",
+        "prompt": "0.000000015",
+        "completion": "0.00000006",
         "request": null,
         "image": null
       },
@@ -7110,7 +7149,7 @@
       },
       "topProvider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 393216,
         "is_moderated": false
       },
       "supportedParameters": [
@@ -7396,6 +7435,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -7663,6 +7703,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -7834,6 +7875,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -8068,6 +8110,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -8152,6 +8195,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -8308,6 +8352,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "response_format",
@@ -8514,6 +8559,7 @@
         "logit_bias",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -8731,6 +8777,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -8957,6 +9004,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -8972,8 +9020,8 @@
       "provider": "qwen",
       "contextLength": 1024000,
       "pricing": {
-        "prompt": "0.00000004",
-        "completion": "0.0000023",
+        "prompt": "0.00000006",
+        "completion": "0.00000196",
         "request": null,
         "image": null
       },
@@ -9291,6 +9339,7 @@
         "logit_bias",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -9341,6 +9390,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -9390,6 +9440,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -9455,8 +9506,8 @@
       "provider": "nvidia",
       "contextLength": 262144,
       "pricing": {
-        "prompt": "0.000000025",
-        "completion": "0.0000001",
+        "prompt": "0.00000005",
+        "completion": "0.00000016",
         "request": null,
         "image": null
       },
@@ -9483,6 +9534,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -9659,6 +9711,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -10001,6 +10054,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "response_format",
@@ -10047,6 +10101,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -10586,6 +10641,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -10756,6 +10812,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -10926,6 +10983,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -11011,6 +11069,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -11056,6 +11115,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -11179,6 +11239,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -11467,6 +11528,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -11567,6 +11629,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -11610,6 +11673,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -11696,6 +11760,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -11784,6 +11849,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "response_format",
@@ -12024,6 +12090,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -12108,6 +12175,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "response_format",
@@ -12378,6 +12446,7 @@
       },
       "supportedParameters": [
         "max_tokens",
+        "parallel_tool_calls",
         "response_format",
         "seed",
         "structured_outputs",
@@ -12418,6 +12487,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -12508,6 +12578,7 @@
         "frequency_penalty",
         "include_reasoning",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -12685,6 +12756,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -12873,6 +12945,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -12917,6 +12990,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "response_format",
@@ -13016,6 +13090,7 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -13067,6 +13142,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -13116,6 +13192,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -13163,6 +13240,7 @@
       "supportedParameters": [
         "include_reasoning",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -13248,6 +13326,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -13478,6 +13557,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -13573,6 +13653,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -13657,6 +13738,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -13704,6 +13786,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -13725,8 +13808,8 @@
       "provider": "google",
       "contextLength": 262144,
       "pricing": {
-        "prompt": "0.00000005625",
-        "completion": "0.00000016875",
+        "prompt": "0.000000075",
+        "completion": "0.000000225",
         "request": null,
         "image": null
       },
@@ -13869,8 +13952,8 @@
       "provider": "google",
       "contextLength": 262144,
       "pricing": {
-        "prompt": "0.0000002",
-        "completion": "0.0000004",
+        "prompt": "0.000000083",
+        "completion": "0.000000139",
         "request": null,
         "image": null
       },
@@ -14042,6 +14125,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "response_format",
@@ -14173,6 +14257,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "response_format",
         "seed",
@@ -14376,6 +14461,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -14461,6 +14547,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -14545,6 +14632,7 @@
         "frequency_penalty",
         "include_reasoning",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -14636,6 +14724,7 @@
         "logit_bias",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -14732,6 +14821,7 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -14780,6 +14870,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -14865,6 +14956,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -14918,51 +15010,6 @@
       ]
     },
     {
-      "id": "google/gemini-3.1-flash-lite-preview",
-      "name": "Google: Gemini 3.1 Flash Lite Preview",
-      "provider": "google",
-      "contextLength": 1048576,
-      "pricing": {
-        "prompt": "0.00000025",
-        "completion": "0.0000015",
-        "request": null,
-        "image": "0.00000025"
-      },
-      "architecture": {
-        "modality": "text+image+file+audio+video->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "video",
-          "file",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Gemini",
-        "instruct_type": null
-      },
-      "topProvider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 65536,
-        "is_moderated": false
-      },
-      "supportedParameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "seed",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ]
-    },
-    {
       "id": "bytedance-seed/seed-2.0-mini",
       "name": "ByteDance Seed: Seed-2.0-Mini",
       "provider": "bytedance-seed",
@@ -15007,47 +15054,6 @@
       ]
     },
     {
-      "id": "google/gemini-3.1-flash-image-preview",
-      "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-      "provider": "google",
-      "contextLength": 65536,
-      "pricing": {
-        "prompt": "0.0000005",
-        "completion": "0.000003",
-        "request": null,
-        "image": null
-      },
-      "architecture": {
-        "modality": "text+image->text+image",
-        "input_modalities": [
-          "image",
-          "text"
-        ],
-        "output_modalities": [
-          "image",
-          "text"
-        ],
-        "tokenizer": "Gemini",
-        "instruct_type": null
-      },
-      "topProvider": {
-        "context_length": 65536,
-        "max_completion_tokens": 58982,
-        "is_moderated": false
-      },
-      "supportedParameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "seed",
-        "structured_outputs",
-        "temperature",
-        "top_p"
-      ]
-    },
-    {
       "id": "qwen/qwen3.5-35b-a3b",
       "name": "Qwen: Qwen3.5-35B-A3B",
       "provider": "qwen",
@@ -15083,6 +15089,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -15134,6 +15141,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -15183,6 +15191,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -15232,6 +15241,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "response_format",
@@ -15370,6 +15380,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -15543,6 +15554,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -15634,6 +15646,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "response_format",
@@ -15731,6 +15744,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "response_format",
         "structured_outputs",
@@ -15773,6 +15787,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -15821,6 +15836,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -16177,6 +16193,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -16266,6 +16283,7 @@
         "logit_bias",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -16443,6 +16461,7 @@
       "supportedParameters": [
         "include_reasoning",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -16528,6 +16547,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -16772,6 +16792,7 @@
       "supportedParameters": [
         "frequency_penalty",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "response_format",
         "seed",
@@ -16814,6 +16835,7 @@
       "supportedParameters": [
         "frequency_penalty",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "response_format",
         "seed",
@@ -16898,6 +16920,7 @@
       "supportedParameters": [
         "frequency_penalty",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "response_format",
         "seed",
@@ -16941,6 +16964,7 @@
       "supportedParameters": [
         "frequency_penalty",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "response_format",
         "seed",
@@ -17125,6 +17149,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "response_format",
         "stop",
@@ -17179,47 +17204,6 @@
       ]
     },
     {
-      "id": "google/gemini-3-pro-image-preview",
-      "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
-      "provider": "google",
-      "contextLength": 65536,
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.000012",
-        "request": null,
-        "image": "0.000002"
-      },
-      "architecture": {
-        "modality": "text+image->text+image",
-        "input_modalities": [
-          "image",
-          "text"
-        ],
-        "output_modalities": [
-          "image",
-          "text"
-        ],
-        "tokenizer": "Gemini",
-        "instruct_type": null
-      },
-      "topProvider": {
-        "context_length": 65536,
-        "max_completion_tokens": 32768,
-        "is_moderated": false
-      },
-      "supportedParameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "top_p"
-      ]
-    },
-    {
       "id": "openai/gpt-5.1",
       "name": "OpenAI: GPT-5.1",
       "provider": "openai",
@@ -17252,6 +17236,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "reasoning_effort",
         "response_format",
@@ -17545,6 +17530,7 @@
         "include_reasoning",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "reasoning",
         "response_format",
         "stop",
@@ -17632,6 +17618,7 @@
         "logit_bias",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "repetition_penalty",
         "response_format",
@@ -18022,6 +18009,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "repetition_penalty",
         "response_format",
@@ -18154,6 +18142,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "repetition_penalty",
         "response_format",
@@ -18628,47 +18617,6 @@
       ]
     },
     {
-      "id": "anthropic/claude-opus-4.1:batch",
-      "name": "Anthropic: Claude Opus 4.1 (batch)",
-      "provider": "anthropic",
-      "contextLength": 200000,
-      "pricing": {
-        "prompt": "0.0000075",
-        "completion": "0.0000375",
-        "request": null,
-        "image": null
-      },
-      "architecture": {
-        "modality": "text+image+file->text",
-        "input_modalities": [
-          "image",
-          "text",
-          "file"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Claude",
-        "instruct_type": null
-      },
-      "topProvider": {
-        "context_length": 200000,
-        "max_completion_tokens": 32000,
-        "is_moderated": true
-      },
-      "supportedParameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools"
-      ]
-    },
-    {
       "id": "mistralai/codestral-2508",
       "name": "Mistral: Codestral 2508",
       "provider": "mistralai",
@@ -18760,8 +18708,8 @@
       "provider": "qwen",
       "contextLength": 262144,
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
+        "prompt": "0.00000007",
+        "completion": "0.00000028",
         "request": null,
         "image": null
       },
@@ -18779,7 +18727,7 @@
       "topProvider": {
         "context_length": 262144,
         "max_completion_tokens": 235929,
-        "is_moderated": true
+        "is_moderated": false
       },
       "supportedParameters": [
         "frequency_penalty",
@@ -19064,8 +19012,8 @@
       "provider": "qwen",
       "contextLength": 262144,
       "pricing": {
-        "prompt": "0.00000014",
-        "completion": "0.0000008",
+        "prompt": "0.00000009",
+        "completion": "0.00000055",
         "request": null,
         "image": null
       },
@@ -19082,7 +19030,7 @@
       },
       "topProvider": {
         "context_length": 262144,
-        "max_completion_tokens": 235929,
+        "max_completion_tokens": 16384,
         "is_moderated": false
       },
       "supportedParameters": [
@@ -19091,6 +19039,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "repetition_penalty",
         "response_format",
@@ -19332,6 +19281,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "repetition_penalty",
         "response_format",
@@ -19343,50 +19293,6 @@
         "tools",
         "top_k",
         "top_logprobs",
-        "top_p"
-      ]
-    },
-    {
-      "id": "google/gemini-2.5-pro-preview",
-      "name": "Google: Gemini 2.5 Pro Preview 06-05",
-      "provider": "google",
-      "contextLength": 1048576,
-      "pricing": {
-        "prompt": "0.00000125",
-        "completion": "0.00001",
-        "request": null,
-        "image": "0.00000125"
-      },
-      "architecture": {
-        "modality": "text+image+file+audio->text",
-        "input_modalities": [
-          "file",
-          "image",
-          "text",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Gemini",
-        "instruct_type": null
-      },
-      "topProvider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 65536,
-        "is_moderated": false
-      },
-      "supportedParameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
         "top_p"
       ]
     },
@@ -19611,6 +19517,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -19660,6 +19567,7 @@
       "supportedParameters": [
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "response_format",
         "seed",
         "structured_outputs",
@@ -19741,6 +19649,7 @@
       "supportedParameters": [
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "response_format",
         "seed",
         "structured_outputs",
@@ -19863,6 +19772,7 @@
         "logit_bias",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "repetition_penalty",
         "response_format",
@@ -20095,6 +20005,7 @@
         "logit_bias",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "repetition_penalty",
         "response_format",
@@ -20227,6 +20138,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "repetition_penalty",
         "response_format",
@@ -20319,6 +20231,7 @@
         "max_tokens",
         "presence_penalty",
         "reasoning",
+        "structured_outputs",
         "temperature",
         "top_k",
         "top_p",
@@ -20396,6 +20309,7 @@
         "max_tokens",
         "presence_penalty",
         "reasoning",
+        "structured_outputs",
         "temperature",
         "top_k",
         "top_p",
@@ -20511,6 +20425,7 @@
         "frequency_penalty",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "response_format",
         "seed",
@@ -20599,6 +20514,7 @@
         "frequency_penalty",
         "max_tokens",
         "presence_penalty",
+        "structured_outputs",
         "temperature",
         "top_k",
         "top_p",
@@ -20927,6 +20843,7 @@
         "logit_bias",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "prediction",
         "presence_penalty",
         "response_format",
@@ -21278,6 +21195,7 @@
         "logprobs",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "prediction",
         "presence_penalty",
         "response_format",
@@ -21505,6 +21423,7 @@
         "logprobs",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "prediction",
         "presence_penalty",
         "response_format",
@@ -21553,6 +21472,7 @@
         "logit_bias",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "prediction",
         "presence_penalty",
         "response_format",
@@ -21690,6 +21610,7 @@
         "logprobs",
         "max_completion_tokens",
         "max_tokens",
+        "parallel_tool_calls",
         "prediction",
         "presence_penalty",
         "response_format",
