@@ -3,20 +3,20 @@
   "schemaVersion": "1.0.0",
   "sourceName": "OpenRouter Model Catalog",
   "sourceUrl": "https://openrouter.ai/api/v1/models",
-  "sourceFetchedAt": "2026-12-29T08:57:22.046Z",
-  "validatedAt": "2026-12-29T08:57:22.046Z",
+  "sourceFetchedAt": "2026-12-30T08:49:55.519Z",
+  "validatedAt": "2026-12-30T08:49:55.519Z",
   "status": "live",
   "freshness": {
     "cadence": "daily",
     "freshnessPolicy": "live-catalog",
-    "refreshedAt": "2026-12-29T08:57:22.046Z",
-    "snapshotDate": "2026-12-29"
+    "refreshedAt": "2026-12-30T08:49:55.519Z",
+    "snapshotDate": "2026-12-30"
   },
   "lineage": {
     "mode": "catalog-sync",
     "generator": ".github/scripts/sync-models.js"
   },
-  "recordCount": 491,
+  "recordCount": 490,
   "records": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -52,6 +52,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -957,46 +958,13 @@
       "supportedParameters": []
     },
     {
-      "id": "scaledown/toolcall-fast",
-      "name": "ScaleDown: Toolcall Fast",
-      "provider": "scaledown",
-      "contextLength": 100000,
-      "pricing": {
-        "prompt": "0.00000004",
-        "completion": "0",
-        "request": null,
-        "image": null
-      },
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "topProvider": {
-        "context_length": 100000,
-        "max_completion_tokens": 90000,
-        "is_moderated": false
-      },
-      "supportedParameters": [
-        "max_tokens",
-        "tool_choice",
-        "tools"
-      ]
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "provider": "deepseek",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.000000015",
-        "completion": "0.00000006",
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
         "request": null,
         "image": null
       },
@@ -1049,8 +1017,8 @@
       "provider": "deepseek",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.000000038",
-        "completion": "0.000000135",
+        "prompt": "0.00000005",
+        "completion": "0.00000015",
         "request": null,
         "image": null
       },
@@ -1068,7 +1036,7 @@
       },
       "topProvider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 384000,
         "is_moderated": false
       },
       "supportedParameters": [
@@ -1366,8 +1334,8 @@
       "provider": "qwen",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.00000015",
+        "prompt": "0.00000006",
+        "completion": "0.00000036",
         "request": null,
         "image": null
       },
@@ -1385,7 +1353,7 @@
         "instruct_type": null
       },
       "topProvider": {
-        "context_length": 500000,
+        "context_length": 1048576,
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
@@ -1760,8 +1728,8 @@
       "provider": "amazon",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.0000005",
-        "completion": "0.000001337",
+        "prompt": "0.000000496",
+        "completion": "0.000001451",
         "request": null,
         "image": null
       },
@@ -2986,8 +2954,8 @@
       "provider": "tencent",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.000000035",
-        "completion": "0.0000001405",
+        "prompt": "0.00000005",
+        "completion": "0.0000002",
         "request": null,
         "image": null
       },
@@ -3004,8 +2972,8 @@
         "instruct_type": null
       },
       "topProvider": {
-        "context_length": 524288,
-        "max_completion_tokens": 471859,
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "supportedParameters": [
@@ -7130,8 +7098,8 @@
       "provider": "~deepseek",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.000000015",
-        "completion": "0.00000006",
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
         "request": null,
         "image": null
       },
@@ -7600,6 +7568,7 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
+        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "parallel_tool_calls",
@@ -8829,8 +8798,8 @@
       "provider": "z-ai",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.00000045",
-        "completion": "0.000002",
+        "prompt": "0.0000000774",
+        "completion": "0.000001554",
         "request": null,
         "image": null
       },
@@ -11500,8 +11469,8 @@
       "provider": "z-ai",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.00000062",
-        "completion": "0.00000242",
+        "prompt": "0.000000065",
+        "completion": "0.0000052",
         "request": null,
         "image": null
       },
@@ -13385,8 +13354,8 @@
       "provider": "deepseek",
       "contextLength": 1048576,
       "pricing": {
-        "prompt": "0.00000089",
-        "completion": "0.0000015069",
+        "prompt": "0.0000009",
+        "completion": "0.0000017",
         "request": null,
         "image": null
       },
@@ -13952,8 +13921,8 @@
       "provider": "google",
       "contextLength": 262144,
       "pricing": {
-        "prompt": "0.000000083",
-        "completion": "0.000000139",
+        "prompt": "0.00000005",
+        "completion": "0.000000084",
         "request": null,
         "image": null
       },
